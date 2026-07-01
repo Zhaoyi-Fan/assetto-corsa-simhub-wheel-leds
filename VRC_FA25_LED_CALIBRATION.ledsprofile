@@ -1,0 +1,36 @@
+{
+  "CarChoices": [],
+  "UseStrictJSIsolation": false,
+  "EmbeddedJavascript": null,
+  "GlobalBrightness": 100.0,
+  "GlobalBrightnessPreset": {
+    "CurrentMode": 0,
+    "Brightness": 100.0,
+    "BrightnessSettings": {}
+  },
+  "LedContainers": [
+    {
+      "ContentFormula": {
+        "JSExt": 0,
+        "Interpreter": 1,
+        "Expression": "// VRC FA25 LED physical-order CALIBRATION. 6 hue groups, brightness fades within each.\r\n// RED=0-4  GREEN=5-9  BLUE=10-14  YELLOW=15-19  CYAN=20-24  MAGENTA=25 (brightest = lowest index of group).\r\nreturn ['#FF0000','#CF0000','#9F0000','#6F0000','#3F0000','#00FF00','#00CF00','#009F00','#006F00','#003F00','#0000FF','#0000CF','#00009F','#00006F','#00003F','#FFFF00','#CFCF00','#9F9F00','#6F6F00','#3F3F00','#00FFFF','#00CFCF','#009F9F','#006F6F','#003F3F','#FF00FF'];"
+      },
+      "LedCount": 26,
+      "StartPosition": 0,
+      "ContainerType": "ScriptedContent",
+      "Description": "CALIBRATION map"
+    }
+  ],
+  "TestLedsGameData": {
+    "Gear": "N",
+    "MaxRpm": 12500.0,
+    "RPMSMax": 12500.0,
+    "GameRunning": false
+  },
+  "UseProfileBrightness": false,
+  "LastLoaded": "0001-01-01T00:00:00",
+  "Name": "VRC FA25 LED CALIBRATION",
+  "ProfileId": "66099afb-4c1f-40fa-b019-cc77bfa7706d",
+  "GameCode": null,
+  "CarChoice": null
+}
