@@ -30,11 +30,17 @@ The replica maps the car's virtual wheel onto these as documented in the header 
 
 ## Install
 
-1. In SimHub → **Arduino / RGB LEDs → Import profile**, import the `.ledsprofile`.
-2. Assign it to your device and map 26 LEDs.
-3. **Known SimHub quirk:** the first import can offset every LED by +1. If so, toggle
-   `StartPosition` once in the LED editor to correct it. Use the calibration profile to confirm
-   index 0 is where you expect.
+No build needed — the profiles import directly into SimHub.
+
+1. Download `VRC_FA25_Replica_Wheel_LEDs.ledsprofile` from the
+   [latest release](../../releases/latest) (don't copy-paste from the GitHub file view —
+   download the actual file).
+2. In SimHub → **Arduino / RGB LEDs → Import profile**, pick the downloaded `.ledsprofile`.
+3. Assign it to your device and map 26 LEDs.
+4. **Known SimHub quirk:** the first import can offset every LED by +1. If so, toggle
+   `StartPosition` once in the LED editor to correct it.
+5. Optional: import `VRC_FA25_LED_CALIBRATION.ledsprofile` (also in the release) to confirm
+   index 0 is where you expect before racing.
 
 ## Notes
 
